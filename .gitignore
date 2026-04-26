@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+*.db
+*.log
+backend.pid
+uploads/
+frontend/dist
+backend/dist
+.DS_Store
+.vscode
