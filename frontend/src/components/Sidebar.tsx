@@ -10,6 +10,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Zap,
+  User,
 } from 'lucide-react';
 import { useState } from 'react';
 
@@ -19,6 +20,7 @@ const NAV = [
   { to: '/keys', icon: Key, label: 'API Keys' },
   { to: '/history', icon: History, label: 'History' },
   { to: '/settings', icon: Settings, label: 'Settings' },
+  { to: '/about', icon: User, label: 'About Dev' },
 ];
 
 export function Sidebar() {
@@ -114,17 +116,21 @@ export function Sidebar() {
         ))}
       </nav>
 
-      {/* Status */}
+      {/* Developer Credit */}
       {!collapsed && (
-        <div className="p-3 m-2 glass" style={{ borderRadius: 8 }}>
-          <div className="flex items-center gap-2" style={{ marginBottom: 6 }}>
-            <div className="dot-live" />
-            <span style={{ fontSize: 11, color: 'var(--green)', fontWeight: 600 }}>System Online</span>
+        <div className="p-4" style={{ marginTop: 'auto', borderTop: '1px solid var(--bg-700)', opacity: 0.6 }}>
+          <div style={{ fontSize: 10, color: 'var(--text-muted)', marginBottom: 2 }}>
+            Developed by
           </div>
-          <div style={{ fontSize: 10, color: 'var(--text-muted)' }}>
-            <Zap size={9} style={{ display: 'inline', marginRight: 4 }} />
-            AI Providers Ready
-          </div>
+          <a
+            href="https://github.com/balaram753"
+            target="_blank"
+            rel="noreferrer"
+            style={{ fontSize: 11, fontWeight: 700, color: 'var(--accent)', textDecoration: 'none' }}
+            className="hover:underline"
+          >
+            @xoker ✦ 2026
+          </a>
         </div>
       )}
 

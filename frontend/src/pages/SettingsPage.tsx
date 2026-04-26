@@ -126,20 +126,36 @@ export function SettingsPage() {
         {/* About */}
         <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="glass" style={{ padding: '20px 24px' }}>
           <h2 style={{ fontSize: 14, fontWeight: 700, marginBottom: 12 }}>About FlagFinder AI</h2>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, marginBottom: 20 }}>
             {[
               ['Version', '1.0.0 (Phase 1 MVP)'],
               ['License', 'MIT'],
-              ['Backend', 'Node.js + Express + TypeScript'],
-              ['Frontend', 'React 18 + Vite + Tailwind CSS'],
-              ['Database', 'SQLite (better-sqlite3)'],
-              ['Encryption', 'AES-256-GCM'],
+              ['Backend', 'Node.js + Express'],
+              ['Frontend', 'React 18 + Vite'],
+              ['Database', 'SQLite (AES-256)'],
+              ['Status', 'Ready for GitHub'],
             ].map(([k, v]) => (
               <div key={k} style={{ fontSize: 12 }}>
                 <span style={{ color: 'var(--text-muted)' }}>{k}: </span>
                 <span style={{ fontWeight: 600 }}>{v}</span>
               </div>
             ))}
+          </div>
+          
+          <div style={{ borderTop: '1px solid var(--bg-700)', paddingTop: 16 }}>
+            <h3 style={{ fontSize: 13, fontWeight: 700, marginBottom: 8, color: 'var(--accent)' }}>Developer</h3>
+            <p style={{ fontSize: 12, color: 'var(--text-muted)', lineHeight: 1.6, marginBottom: 12 }}>
+              Built with passion for CTFs and AI-assisted reverse engineering. 
+              Always hunting for the next flag.
+            </p>
+            <div style={{ display: 'flex', gap: 12 }}>
+              <a href="https://github.com/xoker" target="_blank" rel="noreferrer" className="btn btn-ghost" style={{ fontSize: 11, padding: '4px 10px' }}>
+                GitHub
+              </a>
+              <a href="#" target="_blank" rel="noreferrer" className="btn btn-ghost" style={{ fontSize: 11, padding: '4px 10px' }}>
+                Portfolio
+              </a>
+            </div>
           </div>
         </motion.div>
       </div>

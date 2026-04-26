@@ -6,6 +6,7 @@ import { AnalyzePage } from './pages/AnalyzePage';
 import { KeysPage } from './pages/KeysPage';
 import { HistoryPage } from './pages/HistoryPage';
 import { SettingsPage } from './pages/SettingsPage';
+import { AboutPage } from './pages/AboutPage';
 import { ToastProvider } from './components/Toast';
 
 function AppShell({ children }: { children: React.ReactNode }) {
@@ -42,6 +43,10 @@ export default function App() {
           <Route
             path="/settings"
             element={<AppShell><SettingsPage /></AppShell>}
+          />
+          <Route
+            path="/about"
+            element={<AppShell><AboutPage /></AppShell>}
           />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
